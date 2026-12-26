@@ -1,0 +1,13 @@
+.orderCall {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 10px;
+    border: 1.5px solid var(--color-accent, #e11d63);
+    background-color: transparent;
+    color: var(--color-accent, #e11d63);
+    line-height: 1.2;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
