@@ -1,0 +1,20 @@
+[33mcommit 41ba07df3d055c0f640f58394a416aea151f3a9e[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;32mhero[m[33m)[m
+Merge: fa31e12 b0bf934
+Author: Яков Соловьев <solokpn1@gmail.com>
+Date:   Sun Dec 27 01:24:57 2026 +0300
+
+    Merge pull request #1 from Soloviev913/Header_and_Footer
+    
+    Реализованы header и footer сайта
+
+[33mcommit b0bf934b8635140ebfaa978fce27ff9548850f70[m[33m ([m[1;31morigin/Header_and_Footer[m[33m, [m[1;32mHeader_and_Footer[m[33m)[m
+Author: Soloviev913 <solokpn1@gmail.com>
+Date:   Sun Dec 27 01:14:23 2026 +0300
+
+    Реализованы header и footer сайта, оформление максимально близко к модели для десктопной версии
+
+[33mcommit fa31e124a995ce15d0e9bd17f656d1cfaf6774ce[m
+Author: Soloviev913 <solokpn1@gmail.com>
+Date:   Thu Dec 24 20:41:30 2026 +0300
+
+    Initial commit

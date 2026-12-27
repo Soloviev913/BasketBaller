@@ -1,0 +1,87 @@
+.hero__inner{
+    display: grid;
+    align-items: center;
+    grid-template-columns: 1fr 1fr;
+}
+
+.hero__content {
+    display: flex;
+    flex-direction: column;
+    align-items:flex-start;
+    gap:20px;
+}
+
+.hero__title {
+    margin: 0;
+    line-height: 50.1px;
+    max-width: 600px;
+    color: var(--color-muted);
+    font-size: 40px;
+}
+
+.hero__subtitle {
+    max-width: 340px;
+}
+
+.hero__title, .hero__subtitle {
+    text-align: left;
+}
+
+
+
+.hero__media {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+
+.hero__stage {
+    position: relative;
+    width: 100%;
+    max-width: 560px;
+    min-height: 320px;
+    display: flex;
+    align-items: flex-end;
+}
+
+.hero__backdrop {
+    margin-left: auto;
+    width: 100%;
+    min-height: 260px;
+    padding: 20px 20px 44px;
+    /*padding: 20px;*/
+    border-radius: var(--radius-md);
+    background-color: var(--color-brand-blue);
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+}
+
+.hero__shoe {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    margin-left: -130%; /* наезд кроссовок на левый край фона */
+    margin-bottom: -60px;
+    pointer-events: none;
+}
+
+.hero__dots {
+    display: flex;
+    gap: 8px;
+}
+
+.hero__dot {
+    width: 10px;
+    height: 10px;
+    padding: 10px;
+    border: none;
+    border-radius: 999px;
+    background: var(--color-border);
+}
+
+.hero__dot--active {
+    width: 24px;
+    background: var(--color-brand-blue);
+}
