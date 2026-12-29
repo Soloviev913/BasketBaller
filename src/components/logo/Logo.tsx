@@ -2,9 +2,13 @@ import styles from './logo.module.css'
 import logoHeader from "../../assets/images/logoBlue.png";
 import logoFooter from "../../assets/images/logoWhite.png";
 
+interface LogoProps {
+    variant: "light" | "dark",
+    className?: string;
+}
 
 export function Logo({className="",
-                     variant = "light"}){
+                     variant = "light"}:LogoProps){
 
     const DARK = "dark";
     const imageSrc = variant === DARK ? logoFooter : logoHeader;

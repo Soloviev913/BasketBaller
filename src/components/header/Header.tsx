@@ -1,15 +1,21 @@
-import  {Container}  from "../Container/Container";
-import  {Logo}  from "../Logo/Logo";
-import {Menu} from "../menu/Menu.jsx";
-import {Calls} from "../calls/Call.jsx";
+import  {Container}  from "../container/Container";
+import  {Logo}  from "../logo/Logo";
+import {Menu} from "../menu/Menu";
+import {Call} from "../calls/Call.tsx";
 
 import cart from "../../assets/images/Cart.png";
 
 import styles from "./Header.module.css";
 // import styles from "../../logo.module.css";
 
+
+
+// interface ContainerProps{
+//
+// }
+
 export function Header() {
-    const formatted = new Intl.NumberFormat("ru-RU").format(3243);
+    const formatted: string = new Intl.NumberFormat("ru-RU").format(3243);
 
     return (
         <header className={styles.header}>
@@ -17,7 +23,7 @@ export function Header() {
 
                 <Logo variant = "light"/>
                 <Menu/>
-                <Calls className = {styles.header__actions}/>
+                <Call className = {styles.header__actions}/>
                 <div className={styles.cart}>
                     <img src={cart} alt = "Корзина"/>
                     <span>{formatted} руб.</span>

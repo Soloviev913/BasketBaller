@@ -1,22 +1,31 @@
 import { useState } from "react";
-import {Container} from "../Container/Container.jsx";
+import {Container} from "../container/Container";
 import styles from "./hero.module.css";
 import crossImg from "../../assets/images/cross.png";
 import backCrossImg from "../../assets/images/backCross.png";
 
 
-const SLIDES = [
+interface Slide{
+    id : string;
+    title: string;
+    text : string;
+    shoe: string;
+    bg: string;
+    alt: string;
+}
+
+const SLIDES: Slide[] = [
     {
         id: "aj1",
         title: "Nike Air Jordan 1",
         text: "Верх из натуральной кожи с лёгкой амортизацией",
         shoe: crossImg,
         bg: backCrossImg,
-        alt: "Кроссовки Nike Air Jordan 1",
+        alt: "Кроссовки Nike Air Jordan 1"
     }
 ];
 export function Hero(){
-    const [activeIndex, setActiveIndex] = useState(0);
+    const [activeIndex, setActiveIndex] = useState<number>(0);
     const current = SLIDES[activeIndex];
     return(
         <section>

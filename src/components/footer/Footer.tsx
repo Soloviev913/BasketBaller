@@ -1,11 +1,12 @@
-import { Container } from "../Container/Container";
-import {Logo} from "../Logo/Logo.jsx";
-import {Menu} from "../menu/Menu.jsx";
+import { Container } from "../container/Container";
+import {Logo} from "../logo/Logo";
+import {Menu} from "../menu/Menu";
 import styles from "./Footer.module.css";
-import {Calls} from "../calls/Call.jsx";
+import {Calls} from "../calls/Call.tsx";
+
 
 export function Footer() {
-    const handleScrollToTop = () =>{
+    const handleScrollToTop = ():void =>{
         window.scrollTo({
            top:0,
            behavior: "smooth"

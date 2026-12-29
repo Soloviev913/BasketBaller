@@ -1,6 +1,10 @@
-import styles from ".//call.module.css";
+import styles from "./call.module.css";
 
-export function Calls({className = ""}){
+interface CallProps{
+    className?: string;
+}
+
+export function Call({className = ""}:CallProps){
     const classes = [className].filter(Boolean).join(" ");
     return(
         <div className={classes}>
